@@ -36,7 +36,9 @@ async function showLogin() {
   app.innerHTML = `<div class="login panel"><h1>Registre factures</h1>${me.no_users ? '<p class="muted">Aucun compte : lancez <code>run.bat adduser NOM admin</code> sur la machine du serveur.</p>' : ""}
     <input id="n" placeholder="Nom" autocomplete="username"><input id="p" type="password" placeholder="Mot de passe" autocomplete="current-password"><button id="go">Se connecter</button></div>`;
   const go = async () => { try { await api("/api/login", { method: "POST", body: { name: $("#n").value, password: $("#p").value } }); start(); } catch (e) { toast(e.message, 1); } };
-  $("#go").onclick = go; $("#p").onkeydown = (e) => e.key === "Enter" && go();
+  $("#go").onclick = go;
+  $("#p").addEventListener("keydown", (e) => { if (e.key === "Enter") go(); });
+  $("#n").focus();
 }
 
 async function start() {
@@ -119,7 +121,7 @@ async function documents() {
     <select id="ty"><option value="">tous types</option>${Object.entries(TYPES).map(([k, v]) => `<option value="${k}" ${p.get("type") === k ? "selected" : ""}>${v}</option>`).join("")}</select>
     <button id="f" class="secondary">Filtrer</button><span class="muted">${rows.length} document(s)</span></div>${docTable(rows, "Aucun document.")}`;
   $("#f").onclick = () => (location.hash = `#/documents?status=${$("#st").value}&type=${$("#ty").value}&q=${encodeURIComponent($("#q").value)}`);
-  $("#q").onkeydown = (e) => e.key === "Enter" && $("#f").click();
+  $("#q").addEventListener("keydown", (e) => { if (e.key === "Enter") $("#f").click(); });
   bindRows();
 }
 

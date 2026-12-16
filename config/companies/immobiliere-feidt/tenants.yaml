@@ -1,0 +1,20 @@
+# Closed list of tenants. A tenant is filled in only when the document names the tenant or its unit.
+# mentions: words that, printed on an invoice or its annex, name this tenant or its unit.
+- name: "Intercoiffure La Coiffe 7 (coiffeur)"
+  mentions: ["intercoiffure", "la coiffe 7", "coiffeur", "salon de coiffure"]
+- name: "Restaurant (locataire à préciser)"
+  mentions: ["restaurant", "scillas restaurant"]
+- name: "Golfline"
+  mentions: ["golfline"]
+- name: "Fressnapf (animalerie)"
+  mentions: ["fressnapf", "animalerie"]
+- name: "Lecuit Opto Technical (photographe)"
+  mentions: ["lecuit", "photographe"]
+- name: "Seventy One Sàrl-S (salon de beauté, enseigne 71)"
+  mentions: ["seventy one", "enseigne 71", "salon de beaute"]
+- name: "Tonic Food + Fashion (compléments alimentaires)"
+  mentions: ["tonic food"]
+- name: "JBF Toys and Trains (magasin LEGO) - cellule / Magasin 5"
+  mentions: ["jbf", "toys and trains", "lego", "magasin 5", "cellule 5"]
+- name: "Fleuriste - serre (locataire à préciser)"
+  mentions: ["fleuriste", "serre"]

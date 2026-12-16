@@ -1,0 +1,28 @@
+# One folder per company. Adding a company = copying this folder and filling it in, no programming.
+id: immobiliere-feidt
+name: "Immobilière Feidt s.e.n.c."
+folder: "Immobilière Feidt"             # folder name in the archive
+vat_number: "LU10349072"
+aliases: ["immobiliere feidt", "immobiliere feidt senc", "feidt senc"]   # how the addressee may be printed
+accounts:
+  main: "LU29 0019 1300 1802 8000"
+  charges: "LU95 0019 2455 3119 5000"
+register_year_start: 2026
+
+properties:
+  - id: scillas
+    name: "Scilla*s Shopping Square"
+    folder: "Scillas Shopping Square"    # no special characters in folder names
+    address: "2-4 rue des Scillas, L-2529 Howald"
+    keywords: ["scillas", "scilla*s", "rue des scillas", "howald"]
+default_property: scillas
+
+# Other companies of the group: an invoice addressed to one of them but paid by this company is kept
+# with a neutral marker (it is not an error).
+group_companies:
+  - name: "Immobilière Alphemi S.A. – Groupe Feidt"
+    aliases: ["alphemi", "immobiliere alphemi"]
+  - name: "Résidence Marguerite Feidt S.A."
+    aliases: ["residence marguerite"]
+  - name: "Bétons Feidt"
+    aliases: ["betons feidt"]

@@ -1,0 +1,72 @@
+# Register rules of Immobilière Feidt s.e.n.c., as decided by Fränz (09-10/09/2026).
+# The system applies these; it never adds to them or reinterprets them. Ambiguous = flagged, never guessed.
+
+closed_lists:
+  document_type: ["Facture", "Frais bancaire", "Acompte", "Note de crédit", "Autre"]
+  category: ["Travaux", "Entretien & maintenance", "Énergie & fluides", "Sécurité",
+             "Honoraires & gestion", "Location matériel", "Taxes & redevances", "Divers"]
+  vat_regime: ["Normal", "Autoliquidation", "Mixte", "Exonéré"]
+  vat_rates_percent: [17, 14, 8, 3, 0]
+  status: ["Complet", "À vérifier", "Non payée (à payer)", "À rapprocher",
+           "Solde à rapprocher", "Paiement non retrouvé", "Acompte en attente"]
+  investigation_status: ["Ouvert", "En cours", "Résolu", "Sans suite"]
+
+# Category follows the invoice description, not the supplier. The supplier's default (suppliers.yaml)
+# is used; when the description contains one of these words, the line is flagged for a person to confirm.
+category_exceptions:
+  - supplier: paul-wagner-et-fils
+    default: "Entretien & maintenance"
+    may_be: "Travaux"
+    words: ["installation", "nouvelle", "nouveau", "transformation", "aménagement", "remplacement complet"]
+  - supplier: acome
+    default: "Travaux"
+    may_be: "Entretien & maintenance"
+    words: ["réparation", "dépannage", "entretien"]
+
+# Opex / CapEx / ... per category, when the supplier has no own value in suppliers.yaml
+nature_by_category:
+  "Entretien & maintenance": Opex
+  "Travaux": CapEx
+  "Location matériel": CapEx
+  "Énergie & fluides": Opex
+  "Sécurité": Opex
+  "Honoraires & gestion": Opex
+  "Divers": Opex
+  "Taxes & redevances": Taxes
+
+# Documents counted but given no register line (scope). A rule matches when ALL its conditions hold.
+out_of_scope:
+  - label: "Avances d'impôts Résidence Marguerite Feidt S.A."
+    addressee_contains: ["residence marguerite"]
+  - label: "Commune Helperknapp (Brouch)"
+    text_contains: ["helperknapp"]
+  - label: "Chambre de Commerce – Résidence Marguerite"
+    supplier: chambre-de-commerce
+    text_contains: ["marguerite"]
+  - label: "Acomé pour Orchimont (Bétons Feidt)"
+    supplier: acome
+    text_contains: ["orchimont"]
+
+late_prior_year_days: 30        # prior-year invoice paid later than this after due date: "À rapprocher"
+
+double_payment:
+  # Flag only on the same invoice number or the same service period, never on the amount alone
+  # for suppliers marked recurring in suppliers.yaml.
+  same_number: true
+  same_period: true
+
+tenant:
+  # Fill the tenant only when the document names the tenant or its unit (tenants.yaml).
+  # A named tenant is not a recharge decision: the owner pays until a decision says otherwise.
+  named_without_decision_note: "refacturation possible, à confirmer"
+
+# Open points per supplier: every invoice of this supplier in the period becomes a point to investigate.
+supplier_open_points:
+  - supplier: g4s
+    from: 2026-01-01
+    note: "Contrat G4S terminé fin 2025 (Brink's a repris). Facture G4S datée 2026 : ni contestée ni normale, à voir."
+
+notes:
+  credit_note_open: "avoir en notre faveur à compenser"
+  payment_without_document: "Factures à réclamer"
+  rounding: "Écart d'arrondi de 0,01 imprimé par le fournisseur, conservé tel quel"

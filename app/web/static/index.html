@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Registre factures</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header id="top" hidden>
+  <div class="brand">Registre factures</div>
+  <select id="company"></select>
+  <nav>
+    <a href="#/apercu">Aperçu</a>
+    <a href="#/revision">Révision <span id="badge-review" class="badge"></span></a>
+    <a href="#/investiguer">À investiguer</a>
+    <a href="#/documents">Documents</a>
+    <a href="#/registre">Registre</a>
+    <a href="#/reclamations">Réclamations</a>
+    <a href="#/runs">Runs</a>
+    <a href="#/test">Test 2026</a>
+  </nav>
+  <div class="me"><span id="me"></span> <button class="link" id="logout">déconnexion</button></div>
+</header>
+<main id="app"></main>
+<div id="toast" hidden></div>
+<script src="/static/app.js"></script>
+</body>
+</html>

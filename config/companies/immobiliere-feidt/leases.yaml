@@ -1,0 +1,11 @@
+# Leases, for the yearly service-charge statements. Statements are only produced for tenants listed here.
+# share_percent: the tenant's share of the common costs (lease key)
+# rechargeable: categories the lease allows to recharge
+# advances: service-charge advances received, per year
+#
+# - tenant: "Golfline"
+#   share_percent: 4.2
+#   rechargeable: ["Entretien & maintenance", "Énergie & fluides", "Sécurité"]
+#   cap: null
+#   advances: {2026: 3600.00}
+[]

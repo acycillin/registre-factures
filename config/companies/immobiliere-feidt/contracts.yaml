@@ -1,0 +1,9 @@
+# Supplier contracts, for the checks "price differs from the contract" and "invoiced after the contract ended".
+# price_net: expected net amount per invoice (leave out if it varies).
+#
+# - supplier: g4s-security-solutions
+#   covers: "Gardiennage"
+#   price_net: 1234.56
+#   start: 2023-01-01
+#   end: 2025-12-31
+[]

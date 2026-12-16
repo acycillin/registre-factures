@@ -1,0 +1,13 @@
+# Single decisions by Fränz that are neither readable nor a rule (for example how one invoice is split).
+# One entry per decision. Applied at every run, after the rules. Fields use the register's column names.
+#
+# - supplier: paul-wagner-et-fils
+#   number: "125105460"
+#   set:
+#     "Locataire concerné": "Intercoiffure La Coiffe 7 (coiffeur)"
+#     "Montant refacturé locataire": 618.40
+#     "Montant à charge propriétaire": 0
+#   note: "Défaut d'alarme causé par l'entreprise du coiffeur"
+#   decided_by: Fränz
+#   date: 2026-09-10
+[]

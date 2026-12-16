@@ -1,0 +1,292 @@
+# Suppliers of Immobilière Feidt s.e.n.c. The system never creates a supplier: an unknown name goes to review.
+# aliases: short names as they may be printed (matched without accents, case, punctuation or legal form).
+# category / nature: defaults from the 2026 register. recurring: never matched or flagged on amount alone.
+
+- id: acome
+  name: "Acomé S.A."
+  aliases: ["acome"]
+  country: LU
+  category: "Travaux"
+  nature: "CapEx"
+
+- id: commune-hesperange
+  name: "Administration Communale de Hesperange"
+  aliases: ["commune de hesperange", "administration communale hesperange", "hesperange"]
+  country: LU
+  category: "Énergie & fluides"
+  nature: "Opex"
+
+- id: alphemi
+  name: "Alphemi S.A. (groupe Feidt)"
+  aliases: ["alphemi"]
+  country: LU
+  category: "Honoraires & gestion"
+  nature: "Opex"
+
+- id: arctic-cooling
+  name: "Arctic Cooling Systems S.à r.l."
+  aliases: ["arctic cooling"]
+  country: LU
+  category: "Entretien & maintenance"
+  nature: "Opex"
+
+- id: arendt-medernach
+  name: "Arendt & Medernach S.A."
+  aliases: ["arendt medernach", "arendt"]
+  country: LU
+  category: "Honoraires & gestion"
+  nature: "Opex"
+
+- id: brinks-alarm
+  name: "Brink's Alarm & Security Technologies S.A."
+  aliases: ["brinks alarm", "brinks alarm security technologies"]
+  country: LU
+  category: "Sécurité"
+  nature: "Opex"
+
+- id: brinks-security
+  name: "Brink's Security Luxembourg S.A."
+  aliases: ["brinks security luxembourg", "brinks security"]
+  country: LU
+  category: "Sécurité"
+  nature: "Opex"
+  recurring: true
+
+- id: molitor
+  name: "Cabinet d'Expertises Molitor S.à r.l."
+  aliases: ["molitor", "cabinet d expertises molitor"]
+  country: LU
+  category: "Honoraires & gestion"
+  nature: "CapEx"
+
+- id: came
+  name: "Came Luxembourg S.A."
+  aliases: ["came luxembourg"]
+  country: LU
+  category: "Travaux"
+  nature: "CapEx"
+
+- id: chambre-de-commerce
+  name: "Chambre de Commerce du Grand-Duché de Luxembourg"
+  aliases: ["chambre de commerce"]
+  country: LU
+  category: "Taxes & redevances"
+  nature: "Taxes"
+
+- id: colliers
+  name: "Colliers Property Management Luxembourg S.à r.l."
+  aliases: ["colliers"]
+  country: LU
+  category: "Honoraires & gestion"
+  nature: "Opex"
+  recurring: true
+
+- id: cm-attert
+  name: "Constructions métalliques Attert S.à r.l. (CM Attert)"
+  aliases: ["cm attert", "constructions metalliques attert"]
+  country: LU
+  category: "Travaux"
+  nature: "CapEx"
+
+- id: d-co
+  name: "D-CO S.à r.l."
+  aliases: ["d co", "dco"]
+  country: LU
+  category: "Divers"
+  nature: "Opex"
+
+- id: debets-schalke
+  name: "Debets Schalke B.V. (NL)"
+  aliases: ["debets schalke"]
+  country: NL
+  category: "Travaux"
+  nature: "CapEx"
+
+- id: enovos
+  name: "Enovos Luxembourg S.A."
+  aliases: ["enovos"]
+  country: LU
+  category: "Énergie & fluides"
+  nature: "Opex"
+  recurring: true
+
+- id: fenster-mersch
+  name: "Fenster Mersch S.A."
+  aliases: ["fenster mersch"]
+  country: LU
+  category: "Travaux"
+  nature: "CapEx"
+
+- id: lux-partners
+  name: "Fiduciaire Lux-Partners S.à r.l."
+  aliases: ["lux partners", "fiduciaire lux partners"]
+  country: LU
+  category: "Honoraires & gestion"
+  nature: "Opex"
+
+- id: g4s
+  name: "G4S Security Solutions S.à r.l."
+  aliases: ["g4s"]
+  country: LU
+  category: "Sécurité"
+  nature: "Opex"
+
+- id: geri
+  name: "GERI Management S.A."
+  aliases: ["geri management", "geri"]
+  country: LU
+  category: "Divers"
+  nature: "Opex"
+
+- id: grun-signalisation
+  name: "Grun Signalisation S.à r.l."
+  aliases: ["grun signalisation"]
+  country: LU
+  category: "Divers"
+  nature: "Opex"
+
+- id: inter-toiture
+  name: "Inter Toiture S.à r.l."
+  aliases: ["inter toiture"]
+  country: LU
+  category: "Travaux"
+  nature: "CapEx"
+
+- id: inter-renov
+  name: "Inter-Renov S.à r.l."
+  aliases: ["inter renov"]
+  country: LU
+  category: "Travaux"
+  nature: "CapEx"
+
+- id: isoverde
+  name: "Isoverde S.à r.l. (architecte paysagiste)"
+  aliases: ["isoverde"]
+  country: LU
+  category: "Entretien & maintenance"
+  nature: "Opex"
+
+- id: leo
+  name: "Leo S.A. (Luxembourg Energy Office)"
+  aliases: ["leo", "luxembourg energy office"]
+  country: LU
+  category: "Énergie & fluides"
+  nature: "Opex"
+  recurring: true
+
+- id: mateco
+  name: "Mateco S.à r.l."
+  aliases: ["mateco"]
+  country: LU
+  category: "Location matériel"
+  nature: "CapEx"
+  recurring: true
+
+- id: moreno
+  name: "Moreno Architecture & Associés S.à r.l."
+  aliases: ["moreno architecture"]
+  country: LU
+  category: "Honoraires & gestion"
+  nature: "CapEx"
+
+- id: my-stone
+  name: "My Stone Sàrl"
+  aliases: ["my stone"]
+  country: LU
+  category: "Entretien & maintenance"
+  nature: "Opex"
+
+- id: neuberg
+  name: "Neuberg S.A."
+  aliases: ["neuberg"]
+  country: LU
+  category: "Entretien & maintenance"
+  nature: "Opex"
+
+- id: paul-majerus
+  name: "Paul Majerus Architecte S.A."
+  aliases: ["paul majerus", "pma"]
+  country: LU
+  category: "Honoraires & gestion"
+  nature: "CapEx"
+
+- id: paul-wagner-et-fils
+  name: "Paul Wagner et Fils S.A."
+  aliases: ["paul wagner", "paul wagner et fils", "pwf"]
+  country: LU
+  category: "Entretien & maintenance"
+  nature: "Opex"
+  recurring: true
+
+- id: plafa
+  name: "Plafa S.à r.l."
+  aliases: ["plafa"]
+  country: LU
+  category: "Travaux"
+  nature: "CapEx"
+
+- id: samsic
+  name: "Samsic Facility (Samsic Luxembourg)"
+  aliases: ["samsic"]
+  country: LU
+  category: "Entretien & maintenance"
+  nature: "Opex"
+  recurring: true
+
+- id: seco-expert
+  name: "Seco Expert S.A."
+  aliases: ["seco expert"]
+  country: LU
+  category: "Honoraires & gestion"
+  nature: "Opex"
+
+- id: seco-safety
+  name: "Seco Safety ASBL"
+  aliases: ["seco safety"]
+  country: LU
+  category: "Sécurité"
+  nature: "Opex"
+
+- id: spuerkeess
+  name: "Spuerkeess (Banque et Caisse d'Épargne de l'État)"
+  aliases: ["spuerkeess", "bcee", "banque et caisse d epargne de l etat"]
+  country: LU
+  category: "Divers"
+  nature: "Frais bancaires"
+  vat_regime: Exonéré
+  bank: true
+
+- id: staikos-3d
+  name: "Staikos 3D GmbH (DE)"
+  aliases: ["staikos 3d", "staikos"]
+  country: DE
+  category: "Travaux"
+  nature: "CapEx"
+
+- id: team-aem
+  name: "Team AEM S.à r.l. (Atelier Électrique Mertert)"
+  aliases: ["team aem", "atelier electrique mertert"]
+  country: LU
+  category: "Travaux"
+  nature: "CapEx"
+
+- id: theos
+  name: "Theos Construction"
+  aliases: ["theos construction", "theos"]
+  country: LU
+  category: "Travaux"
+  nature: "CapEx"
+
+- id: tralux
+  name: "Tralux Construction S.à r.l."
+  aliases: ["tralux"]
+  country: LU
+  category: "Travaux"
+  nature: "CapEx"
+
+- id: vitralux
+  name: "Vitralux Bradtke S.à r.l."
+  aliases: ["vitralux", "vitralux bradtke"]
+  country: LU
+  category: "Travaux"
+  nature: "CapEx"

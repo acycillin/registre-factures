@@ -1,0 +1,38 @@
+# System settings. Values in .env override these (see .env.example).
+
+data_dir: data                 # where everything the system saves goes (DATA_DIR in .env)
+dpi: 200                       # page image resolution sent to the models
+max_pages_per_read: 8          # long documents: first 4 + last 4 pages are read
+
+# The two readers. A value counts only when both return the same (sections "Reading" of the design).
+# kind vision_json:       one vision model looks at the page images and answers in JSON
+# kind ocr_then_extract:  an OCR model turns the pages into text, a separate text model extracts the fields
+readers:
+  reader_a:
+    kind: vision_json
+    model: qwen3.8:27b
+    num_ctx: 32768
+    think: false
+  reader_b:
+    kind: ocr_then_extract
+    ocr_model: glm-ocr
+    ocr_prompt: "Text Recognition:"
+    extract_model: gpt-oss:20b
+    num_ctx: 32768
+    think: low
+
+classifier: reader_a           # which reader sorts the pages (page type + header for grouping)
+
+llm:
+  backend: ollama              # ollama | openai (vLLM, SGLang ...)
+  endpoint: http://localhost:11434
+  timeout_seconds: 600
+  retries: 3
+  keep_alive: 30m
+
+dashboard:
+  host: 127.0.0.1              # 0.0.0.0 to reach it from other machines on the network
+  port: 8765
+  nightly_run: "02:00"         # time of the automatic run while the dashboard runs; empty = off
+
+reference_file: reference/reference_2026.json   # the closed 2026 register, used by "run test"
